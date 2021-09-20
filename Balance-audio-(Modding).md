@@ -12,3 +12,6 @@
 
 ### Batch rename bad suffixes (i.e. .ogg.wav => .wav)
 `find . -name "*.ogg.wav" -exec rename -v 's/\.ogg\.wav$/\.wav/i' {} \;`
+
+### Batch rename bad suffixes (.ogg.wav-mono.wav.ogg => .ogg), overwrite original
+`find . -name "*.ogg.wav-mono.wav.ogg" -exec rename -f -v 's/\.ogg\.wav-mono\.wav\.ogg$/\.ogg/i' {} \;`
