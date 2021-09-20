@@ -1,3 +1,6 @@
+## Docker
+See https://github.com/Inventorum-Development-Team/tools-normalizer
+
 ### Normalize all `.wav` files to to -9 dBFS
 `find -iname '*.wav' -print -exec ffmpeg-normalize -f {} --normalization-type peak --target-level -9 --output {} \;`
 
